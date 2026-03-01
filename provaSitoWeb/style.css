@@ -1,0 +1,129 @@
+/* RESET BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #0f172a; /* sfondo scuro */
+  color: #e5e7eb;
+  line-height: 1.5;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #020617;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+header h1.hero-title {
+  font-family: 'Montserrat', sans-serif;  /* font moderno */
+  font-size: 3.5rem;                       /* un po’ più piccolo */
+  color: #ffffff;                           /* lettere bianche */
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  background-color: #00f0ff;               /* neon background */
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 0;
+  text-align: center;
+}
+
+/* SHOP CONTAINER */
+.shop-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+/* SINGOLO PRODOTTO */
+.product {
+  background-color: #1f2937;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* IMMAGINI PRODOTTO */
+.product img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* NOME PRODOTTO */
+.product h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #f3f4f6;
+  font-weight: 600;
+}
+
+/* PREZZO */
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #facc15;  /* giallo acceso */
+}
+
+/* BOTTONE MODERNO/FUTURISTICO */
+button {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9); /* gradiente azzurro */
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 50px;          /* pill button */
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6), 0 0 10px rgba(56, 189, 248, 0.4);
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8); /* invertiamo gradiente */
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .shop-container {
+    gap: 20px;
+    padding: 20px 10px;
+  }
+
+  .product {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .product {
+    width: 90%;
+  }
+
+  header h1.hero-title {
+    font-size: 2.5rem;
+  }
+}
